@@ -1,0 +1,86 @@
+import { StyleSheet } from "react-native";
+import { COLORS, RADIUS, SPACING } from "../constants/theme";
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: COLORS.black,
+    justifyContent: "space-between",
+  },
+  backgroundVideo: {
+    position: "absolute",
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    width: "100%",
+    height: "100%",
+  },
+  overlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: "rgba(0, 0, 0, 0.35)",
+  },
+  brandContainer: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+    paddingHorizontal: SPACING.xl,
+  },
+  logo: {
+    width: 280,
+    height: 168,
+    resizeMode: "contain",
+  },
+  tagline: {
+    color: COLORS.white,
+    fontSize: 16,
+    letterSpacing: 0.4,
+    textAlign: "center",
+    marginTop: -12,
+    opacity: 0.92,
+  },
+  googleLoginContainer: {
+    width: "100%",
+    paddingHorizontal: SPACING.xl,
+    paddingBottom: 48,
+    alignItems: "center",
+  },
+  googleButton: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: COLORS.white,
+    paddingVertical: 16,
+    paddingHorizontal: 20,
+    borderRadius: RADIUS.lg,
+    marginBottom: SPACING.md,
+    width: "100%",
+    maxWidth: 360,
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 8 },
+    shadowOpacity: 0.2,
+    shadowRadius: 16,
+    elevation: 6,
+  },
+  googleIconContainer: {
+    width: 24,
+    height: 24,
+    justifyContent: "center",
+    alignItems: "center",
+    marginRight: 12,
+  },
+  googleButtonText: {
+    fontSize: 15,
+    fontWeight: "600",
+    color: COLORS.black,
+    textAlign: "center",
+    letterSpacing: 0.2,
+  },
+  termsText: {
+    textAlign: "center",
+    fontSize: 12,
+    lineHeight: 18,
+    color: "rgba(255,255,255,0.75)",
+    maxWidth: 280,
+  },
+});
