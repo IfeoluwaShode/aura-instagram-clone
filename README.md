@@ -172,4 +172,14 @@ For support and questions, please open an issue in the GitHub repository.
 
 ---
 
+##Pictures
+<img width="729" height="631" alt="Screenshot 2026-07-04 115842" src="https://github.com/user-attachments/assets/5ebcb6d9-712b-4cfb-a934-27591d4074b7" />
+<img width="742" height="630" alt="Screenshot 2026-07-04 115833" src="https://github.com/user-attachments/assets/9d2838da-ed08-4229-9582-20499eca06d6" />
+<img width="747" height="619" alt="Screenshot 2026-07-04 115825" src="https://github.com/user-attachments/assets/942dd8ea-1077-4790-88e3-fc8ec4896548" />
+<img width="749" height="528" alt="Screenshot 2026-07-04 115812" src="https://github.com/user-attachments/assets/ae733f4e-ddb5-4959-8e0d-05d583c2932b" />
+<img width="740" height="631" alt="Screenshot 2026-07-04 115800" src="https://github.com/user-attachments/assets/19afb87c-12fe-449a-b547-0f44f5f4e611" />
+<img width="747" height="640" alt="Screenshot 2026-07-04 115850" src="https://github.com/user-attachments/assets/3c8d0274-6fb6-485a-b530-91f34e6af0f5" />
+
+
 **Note**: This is a production-ready MVP with all core features implemented. The app is fully functional and ready for deployment with proper environment configuration.
+
